@@ -1,0 +1,30 @@
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+
+# Unggahan pengelola: buku pustaka dan rekaman choukai.
+# Isinya bisa berupa bahan berhak cipta, jadi tidak ikut
+# masuk ke repositori.
+/storage/app/private/pustaka
+/storage/app/private/choukai
+/storage/app/public
+/vendor
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/auth.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
